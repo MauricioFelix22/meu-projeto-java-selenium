@@ -1,0 +1,9 @@
+com\exemplo\test\BaseTest.class
+com\exemplo\pageObject\SitePO.class
+com\exemplo\test\BeforeClass.class
+com\exemplo\test\SiteTest.class
+com\exemplo\pageObject\BasePO.class
+com\exemplo\pageObject\LoginPO.class
+com\exemplo\pageObject\ControleDeProdutoPO.class
+com\exemplo\test\LoginTest.class
+com\exemplo\test\ControleDeProdutoTest.class
